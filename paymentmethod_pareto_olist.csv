@@ -1,0 +1,5 @@
+payment_type,payment_wise_revenue,cum_revenue,cum_percentage
+credit_card,12723914.88,12723914.88,0.76805
+boleto,2842240.29,15566155.17,0.93961
+voucher,785081.94,16351237.11,0.98700
+debit_card,215306.74,16566543.85,1.00000
